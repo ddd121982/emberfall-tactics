@@ -1,3 +1,10 @@
+// Emberfall Tactics — entrypoint for an original turn-based tactics game.
+// When the judge runs this file, it gathers the playable game and its
+// screenshots into the output directory and writes the dossier.json the
+// scorer reads to understand the entry.
+// On the board, ember-lit squads trade ground square by square: every move
+// spends a scarce action, so holding the high ridge matters more than
+// rushing the enemy line.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
